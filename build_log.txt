@@ -1,0 +1,225 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : Error: 
+Cannot apply 
+unknown utility 
+class `md:px-12`. 
+Are you using CSS 
+modules or similar 
+and missing 
+`@reference`? https:
+//tailwindcss.com/do
+cs/functions-and-dir
+ectives#reference-di
+rective
+At line:1 char:1
++ & "C:\Program File
+s\nodejs/node.exe" 
+"C:\Program Files\no
+dejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (Erro   
+ r: Cannot a...r    
+ence-directive:    
+String) [], Rem    
+oteException
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+    [2m[at 
+onInvalidCandidate (
+C:\Users\USER\.gemin
+i\antigravity\scratc
+h\aryan-portfolio\no
+de_modules\tailwindc
+ss\dist\lib.js:21:13
+14)][0m
+    [2m[at Te (C:\U
+sers\USER\.gemini\an
+tigravity\scratch\ar
+yan-portfolio\node_m
+odules\tailwindcss\d
+ist\lib.js:16:36326)
+][0m
+    [2m[at C:\Users
+\USER\.gemini\antigr
+avity\scratch\aryan-
+portfolio\node_modul
+es\tailwindcss\dist\
+lib.js:21:355][0m
+    [2m[at Rr (C:\U
+sers\USER\.gemini\an
+tigravity\scratch\ar
+yan-portfolio\node_m
+odules\tailwindcss\d
+ist\lib.js:3:1718)]
+[0m
+    [2m[at _ (C:\Us
+ers\USER\.gemini\ant
+igravity\scratch\ary
+an-portfolio\node_mo
+dules\tailwindcss\di
+st\lib.js:3:1377)][
+0m
+    [2m[at $e (C:\U
+sers\USER\.gemini\an
+tigravity\scratch\ar
+yan-portfolio\node_m
+odules\tailwindcss\d
+ist\lib.js:21:172)]
+[0m
+    [2m[at un (C:\U
+sers\USER\.gemini\an
+tigravity\scratch\ar
+yan-portfolio\node_m
+odules\tailwindcss\d
+ist\lib.js:38:294)]
+[0m
+    [2m[at process.
+processTicksAndRejec
+tions (node:internal
+/process/task_queues
+:103:5)][0m
+    [2m[at async 
+cn (C:\Users\USER\.g
+emini\antigravity\sc
+ratch\aryan-portfoli
+o\node_modules\tailw
+indcss\dist\lib.js:3
+8:631)][0m
+    [2m[at async 
+Xr (C:\Users\USER\.g
+emini\antigravity\sc
+ratch\aryan-portfoli
+o\node_modules\@tail
+windcss\node\dist\in
+dex.js:10:3417)][0m
+
+> Build error 
+occurred
+Error: Turbopack 
+build failed with 1 
+errors:
+./src/app/globals.cs
+s
+Error evaluating 
+Node.js code
+CssSyntaxError: 
+tailwindcss: C:\User
+s\USER\.gemini\antig
+ravity\scratch\aryan
+-portfolio\src\app\g
+lobals.css:1:1: 
+Cannot apply 
+unknown utility 
+class `md:px-12`. 
+Are you using CSS 
+modules or similar 
+and missing 
+`@reference`? https:
+//tailwindcss.com/do
+cs/functions-and-dir
+ectives#reference-di
+rective
+    at Input.error (
+node_modules/postcss
+/lib/input.js:135:16
+) [C:\Users\USER\.ge
+mini\antigravity\scr
+atch\aryan-portfolio
+\.next\build\chunks\
+node_modules_fe693df
+6._.js:4651:22]
+    at Root.error (n
+ode_modules/postcss/
+lib/node.js:146:32) 
+[C:\Users\USER\.gemi
+ni\antigravity\scrat
+ch\aryan-portfolio\.
+next\build\chunks\no
+de_modules_fe693df6.
+_.js:928:38]
+    [at Object.Once 
+(C:\Users\USER\.gemi
+ni\antigravity\scrat
+ch\aryan-portfolio\n
+ode_modules\@tailwin
+dcss\postcss\dist\in
+dex.js:10:6911)]
+    [at process.proc
+essTicksAndRejection
+s (node:internal/pro
+cess/task_queues:103
+:5)]
+    at async 
+LazyResult.runAsync 
+(node_modules/postcs
+s/lib/lazy-result.js
+:293:11) [C:\Users\U
+SER\.gemini\antigrav
+ity\scratch\aryan-po
+rtfolio\.next\build\
+chunks\node_modules_
+fe693df6._.js:6206:2
+1]
+    at async 
+transform (turbopack
+:///[turbopack-node]
+/transforms/postcss.
+ts:70:34) [C:\Users\
+USER\.gemini\antigra
+vity\scratch\aryan-p
+ortfolio\.next\build
+\chunks\[root-of-the
+-server]__51225daf._
+.js:146:36]
+    at async run (tu
+rbopack:///[turbopac
+k-node]/ipc/evaluate
+.ts:92:23) [C:\Users
+\USER\.gemini\antigr
+avity\scratch\aryan-
+portfolio\.next\buil
+d\chunks\[root-of-th
+e-server]__974941ed.
+_.js:443:31]
+
+Import trace:
+  Client Component 
+Browser:
+    ./src/app/global
+s.css [Client 
+Component Browser]
+    ./src/app/layout
+.tsx [Server 
+Component]
+
+
+    at async 
+transform (turbopack
+:///[turbopack-node]
+/transforms/postcss.
+ts:70:34) [C:\Users\
+USER\.gemini\antigra
+vity\scratch\aryan-p
+ortfolio\.next\build
+\chunks\[root-of-the
+-server]__51225daf._
+.js:146:36])
+    at async run (tu
+rbopack:///[turbopac
+k-node]/ipc/evaluate
+.ts:92:23) [C:\Users
+\USER\.gemini\antigr
+avity\scratch\aryan-
+portfolio\.next\buil
+d\chunks\[root-of-th
+e-server]__974941ed.
+_.js:443:31])
